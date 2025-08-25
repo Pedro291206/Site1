@@ -1,0 +1,18 @@
+body {
+
+    background-color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: blueviolet;
+}
+
+.Titulo-Linguagem {
+    color: brown;
+}
+
+#exclusivo {
+    background-color: chocolate;
+}
